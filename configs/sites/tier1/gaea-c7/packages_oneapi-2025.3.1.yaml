@@ -13,7 +13,7 @@ packages:
     buildable: False
     externals:
     - spec: cray-mpich@9.2.0
-      prefix: /sw/gaea-c7/spack/envs/env_26.06/opt/intel-oneapi-compilers-2025.3.1/cray-mpich-9.2.0-lijx55dkid53jsvrnyfmzcy3i43cbqga
+      prefix: /sw/gaea-c7/spack/envs/env_26.06/opt/intel-oneapi-compilers-2025.3.1/cray-mpich-9.2.0-fupk6i7xvprupy7tjsqc3ipubj57sfgc
       modules:
       - cray-mpich/9.2.0
       - libfabric/2.5.1
@@ -35,12 +35,12 @@ packages:
               /opt/cray/pe/libsci/25.03.0/INTEL/2025.0/x86_64/lib:\
               /usr/lib/gcc/x86_64-redhat-linux/11:\
               /opt/intel/oneapi/compiler/2025.2/lib:\
-              /sw/gaea-c7/spack/envs/env_26.06/opt/intel-oneapi-compilers-2025.3.1/cray-mpich-9.2.0-lijx55dkid53jsvrnyfmzcy3i43cbqga/lib"
+              /sw/gaea-c7/spack/envs/env_26.06/opt/intel-oneapi-compilers-2025.3.1/cray-mpich-9.2.0-fupk6i7xvprupy7tjsqc3ipubj57sfgc/lib"
   intel-oneapi-mkl:
     buildable: False
     externals:
     - spec: intel-oneapi-mkl@2025.3.1
-      prefix: /sw/gaea-c7/spack/envs/env_26.06/opt/intel-oneapi-compilers-2025.3.1/intel-oneapi-mkl-2025.3.1-xxdwsuy4jxt34coagmd66yhi33u2fy6v
+      prefix: /sw/gaea-c7/spack/envs/env_26.06/opt/intel-oneapi-compilers-2025.3.1/intel-oneapi-mkl-2025.3.1-uusjnucwclztq4hgg63fgb7vcdxxx6ie
       modules:
       - intel-oneapi-mkl/2025.3.1
   gcc:
